@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
+/* function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>¡Hola React!</h1>
+      <p>Este es mi primer componente.</p>
     </div>
   );
 }
 
-export default App;
+export default App; (punto 1)*/
+
+
+/* import Saludo from './Saludo.js' (Punto 2) */
+ import Contador from './Contador.jsx';  
+<Contador /> 
+  
+export default Contador;
+
+
+/* function App() {
+  return (
+    <div>
+      <Saludo nombre="Santiago" />
+      <Saludo nombre="Laura" />
+    </div>
+  )
+}
+
+export default App
+*/
