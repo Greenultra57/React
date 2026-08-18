@@ -7,7 +7,7 @@
   );
 }
 
-export default App; (punto 1)*/
+export default App; (punto 1)*/ 
 
 
 /* import Saludo from './Saludo.js' (Punto 2) */
